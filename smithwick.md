@@ -249,7 +249,7 @@ lano county.  4th weekend of October -- Saturday, October 22, 2022 9:00 AM  5:00
 
 ### Restaurants
 
-- [Ehab Mediterranean Buffet](https://www.facebook.com/profile.php?id=61575520561685) - Ms. Betina's favorite Mediterranean buffet, in Austin
+- [Ehab Mediterranean Buffet](https://ehabbuffet.com) - Ms. Betina's favorite Mediterranean buffet - [12636 Research Blvd, Austin, TX 78759](https://maps.google.com/?q=12636+Research+Blvd,+Austin,+TX+78759) - [Facebook](https://www.facebook.com/profile.php?id=61575520561685)
 
 ### Texas Parks and Wildlife
 
