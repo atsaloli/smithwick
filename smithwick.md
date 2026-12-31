@@ -251,6 +251,10 @@ lano county.  4th weekend of October -- Saturday, October 22, 2022 9:00 AM  5:00
 - [Highland Lakes Canine Rescue](https://www.highlandlakescaninerescue.org/)
 - [Austin Steam Train Association](https://www.austinsteamtrain.org/)
 
+### Restaurants
+
+- [Ehab Mediterranean Buffet](https://ehabbuffet.com) - Ms. Betina's favorite Mediterranean buffet - [12636 Research Blvd, Austin, TX 78759](https://maps.google.com/?q=12636+Research+Blvd,+Austin,+TX+78759) - [Facebook](https://www.facebook.com/profile.php?id=61575520561685)
+
 ### Texas Parks and Wildlife
 
 #### Inks Lake State Park
